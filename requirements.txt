@@ -1,0 +1,20 @@
+# CodePilot 零外部依赖声明
+# 本项目仅使用Python标准库，无需安装任何第三方依赖
+# 使用的标准库模块:
+#   - http.client / urllib: HTTP请求
+#   - json: JSON处理
+#   - os / pathlib: 文件系统操作
+#   - subprocess: 进程管理
+#   - argparse: 命令行参数解析
+#   - re: 正则表达式
+#   - sys: 系统相关
+#   - tempfile: 临时文件
+#   - html.parser: HTML解析
+#   - fnmatch: 文件名匹配
+#   - signal: 信号处理
+#   - ssl: SSL/TLS
+#   - unittest: 单元测试
+#   - abc: 抽象基类
+#   - typing: 类型注解
+#   - time: 时间相关
+#   - io: IO操作
